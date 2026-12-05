@@ -1,0 +1,1 @@
+Eden is released under the [MIT License](https://github.com/imMohammedSahil/Eden/blob/main/LICENSE) | [Contributing](https://github.com/imMohammedSahil/Eden/blob/main/CONTRIBUTING.md) | [Security Policy](https://github.com/imMohammedSahil/Eden/blob/main/SECURITY.md)
